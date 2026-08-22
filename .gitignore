@@ -1,0 +1,15 @@
+node_modules
+.vercel
+screenshots
+artifacts
+attachments
+*.log
+.DS_Store
+dist
+.output
+.nitro
+.tanstack
+.tsbuildinfo
+.grok/*
+!.grok/app-env.json
+AGENTS.md
