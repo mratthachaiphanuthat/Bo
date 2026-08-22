@@ -13,7 +13,7 @@ export function ProjectGrid() {
           <Link
             to="/$slug"
             params={{ slug: p.slug }}
-            className="group relative block overflow-hidden rounded-md bg-panel"
+            className="group relative block overflow-hidden rounded-md bg-paper"
           >
             <span className="relative block aspect-square overflow-hidden">
               <img
@@ -21,7 +21,7 @@ export function ProjectGrid() {
                 alt=""
                 className="size-full object-contain transition-transform duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-105"
               />
-              <span className="absolute inset-0 flex items-center justify-center bg-panel/0 opacity-0 transition-all duration-300 group-hover:bg-panel/92 group-hover:opacity-100 group-focus-visible:bg-panel/92 group-focus-visible:opacity-100">
+              <span className="absolute inset-0 flex items-center justify-center bg-paper/0 opacity-0 transition-all duration-300 group-hover:bg-paper/92 group-hover:opacity-100 group-focus-visible:bg-paper/92 group-focus-visible:opacity-100">
                 <span className="px-3 text-center font-sans text-sm font-medium tracking-wide text-quiet">
                   {p.title}
                 </span>

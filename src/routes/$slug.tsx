@@ -61,7 +61,7 @@ function ProjectPage() {
 
       <div className="mt-10 flex flex-col gap-6">
         {project.images.map((img) => (
-          <figure key={img.src} className="overflow-hidden rounded-md bg-rule">
+          <figure key={img.src} className="overflow-hidden rounded-md bg-paper py-20">
             <img src={img.src} alt={img.alt} className="block w-full" />
           </figure>
         ))}
