@@ -1,4 +1,4 @@
-import { Link } from "@tanstack/react-router";
+import { Link } from "react-router-dom";
 import { projects } from "@/data/projects";
 
 export function ProjectGrid() {
@@ -11,8 +11,7 @@ export function ProjectGrid() {
           style={{ animationDelay: `${Math.min(i, 12) * 40}ms` }}
         >
           <Link
-            to="/$slug"
-            params={{ slug: p.slug }}
+            to={`/${p.slug}`}
             className="group relative block overflow-hidden rounded-md bg-paper"
           >
             <span className="relative block aspect-square overflow-hidden">

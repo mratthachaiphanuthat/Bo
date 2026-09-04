@@ -1,5 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
-import { Link, useRouterState } from "@tanstack/react-router";
+import { Link, useLocation } from "react-router-dom";
 import { Menu, X } from "lucide-react";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
@@ -45,8 +45,7 @@ function NavList({
         return (
           <li key={p.slug}>
             <Link
-              to="/$slug"
-              params={{ slug: p.slug }}
+              to={`/${p.slug}`}
               onClick={onNavigate}
               className={
                 "block text-sm tracking-wide transition-colors duration-200 " +
@@ -65,7 +64,7 @@ function NavList({
 }
 
 export function SiteShell({ children }: { children: ReactNode }) {
-  const pathname = useRouterState({ select: (s) => s.location.pathname });
+  const { pathname } = useLocation();
   const [open, setOpen] = useState(false);
 
   useEffect(() => {
