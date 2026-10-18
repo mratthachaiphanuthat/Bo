@@ -1,4 +1,4 @@
-# Atthachai Phanuthat — Portfolio
+
 
 A personal portfolio site. Plain **Vite + React 19 + TypeScript + Tailwind CSS v4 + React Router** — no framework-specific platform tooling, no unused dependencies.
 
