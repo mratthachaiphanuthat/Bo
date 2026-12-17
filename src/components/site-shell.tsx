@@ -4,6 +4,8 @@ import { Menu, X } from "lucide-react";
 import { projects } from "@/data/projects";
 import { site } from "@/data/site";
 import { LinkedInIcon } from "@/components/social-icons";
+import { CookieBanner } from "@/components/cookie-banner";
+import { OPEN_COOKIE_SETTINGS_EVENT } from "@/lib/consent";
 
 const socialIcons = {
   LinkedIn: LinkedInIcon,
@@ -155,6 +157,26 @@ export function SiteShell({ children }: { children: ReactNode }) {
           </footer>
         </div>
       </div>
+
+      <footer className="border-t border-rule bg-paper">
+        <div className="mx-auto flex min-h-10 max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-2 text-xs tracking-wide text-faint lg:px-10">
+          <span>© {new Date().getFullYear()} {site.name}</span>
+          <nav aria-label="Legal" className="flex items-center gap-5">
+            <Link to="/privacy" className="transition-colors duration-200 hover:text-ink">
+              Privacy
+            </Link>
+            <button
+              type="button"
+              onClick={() => window.dispatchEvent(new Event(OPEN_COOKIE_SETTINGS_EVENT))}
+              className="transition-colors duration-200 hover:text-ink"
+            >
+              Cookie settings
+            </button>
+          </nav>
+        </div>
+      </footer>
+
+      <CookieBanner />
     </div>
   );
 }
