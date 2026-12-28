@@ -5,6 +5,8 @@
   --font-serif: "Instrument Serif", "Iowan Old Style", "Palatino Linotype", serif;
 
   --color-paper: #ffffff;
+  /* Matches the background of the OrangeSQL thumbnail. */
+  --color-tint: #fafafa;
   --color-ink: #1c1b18;
   --color-quiet: #7a756c;
   --color-faint: #b4aea4;
