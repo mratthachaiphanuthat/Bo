@@ -43,9 +43,6 @@ export const projects: Project[] = [
       "LUJO Noir is a complete design for OrangeSQL based on the Lujo Collective site. It comes with its own editor and 268 images.",
       "OrangeSQL is written in Python with Django and is an early test build. Bot checks, request throttling, and an Under Attack page are planned for later releases.",
     ],
-    links: [
-      { label: "LUJO Noir on GitHub", href: "https://github.com/mratthachaiphanuthat/Webpacks-for-Orangesql" },
-    ],
   },
   {
     slug: "lujocollective",
