@@ -23,6 +23,31 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "orangesql",
+    title: "OrangeSQL",
+    nav: "OrangeSQL",
+    category: "Product",
+    year: "2026",
+    role: "Creator",
+    thumb: "/projects/orangesql/index.webp",
+    images: [
+      { src: "/projects/orangesql/1.webp", alt: "OrangeSQL setup wizard, site and admin account step" },
+      { src: "/projects/orangesql/2.webp", alt: "OrangeSQL admin home" },
+      { src: "/projects/orangesql/3.webp", alt: "OrangeSQL post editor with image upload" },
+      { src: "/projects/orangesql/4.webp", alt: "OrangeSQL form for deploying a site design from GitHub" },
+    ],
+    body: [
+      "OrangeSQL is a content management system built around privacy and security. The concept is a site that is protected from the moment it is installed, on ordinary shared hosting, with no server to manage.",
+      "Setup is a two-step wizard in the browser, opened with a one-time token. It tests the database login before saving it, creates the admin account, then switches itself off for good.",
+      "The admin holds posts, pages, and an image library. A site design comes from GitHub: paste the link, press Deploy, and the theme, pages, and images go live. Earlier versions are kept, so a site can be rolled back.",
+      "LUJO Noir is a complete design for OrangeSQL based on the Lujo Collective site. It comes with its own editor and 268 images.",
+      "OrangeSQL is written in Python with Django and is an early test build. Bot checks, request throttling, and an Under Attack page are planned for later releases.",
+    ],
+    links: [
+      { label: "LUJO Noir on GitHub", href: "https://github.com/mratthachaiphanuthat/Webpacks-for-Orangesql" },
+    ],
+  },
+  {
     slug: "lujocollective",
     title: "Lujo Collective",
     nav: "Lujo Collective",
