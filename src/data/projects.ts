@@ -23,6 +23,26 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    slug: "lujocollective",
+    title: "Lujo Collective",
+    nav: "Lujo Collective",
+    category: "Web",
+    role: "Website",
+    thumb: "/projects/lujocollective/index.webp",
+    images: [
+      { src: "/projects/lujocollective/1.webp", alt: "Lujo Collective homepage" },
+      { src: "/projects/lujocollective/2.webp", alt: "Lujo Collective portfolio grid" },
+      { src: "/projects/lujocollective/3.webp", alt: "Lujo Collective project page for Fisher Island Market" },
+      { src: "/projects/lujocollective/4.webp", alt: "Lujo Collective homepage studio section" },
+    ],
+    body: [
+      "Lujo Collective is an interior and architectural design studio based in Miami. It works across hospitality, high-end residential, conceptual retail, and workplace. The name is Spanish for luxury.",
+      "The site is dark and led by photography, with Cormorant Garamond headlines, Manrope for the small text, and a muted gold accent.",
+      "It runs on WordPress with a custom theme. The portfolio holds 13 projects across North America, the Caribbean, and Asia, filtered by hospitality, residential, and retail. Each project has its own page with location, sector, and scope.",
+    ],
+    links: [{ label: "lujocollective.com", href: "https://lujocollective.com/prod/" }],
+  },
+  {
     slug: "maikao",
     title: "Dokbua / Ajour",
     nav: "Dokbua/Ajour",
