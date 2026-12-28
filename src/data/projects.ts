@@ -42,6 +42,7 @@ export const projects: Project[] = [
       "The admin holds posts, pages, and an image library. A site design comes from GitHub: paste the link, press Deploy, and the theme, pages, and images go live. Earlier versions are kept, so a site can be rolled back.",
       "OrangeSQL is written in Python with Django and is an early test build. Bot checks, request throttling, and an Under Attack page are planned for later releases.",
     ],
+    links: [{ label: "Full OrangeSQL site", href: "https://orangesqlpage-lwxo.vercel.app/" }],
   },
   {
     slug: "lujocollective",
