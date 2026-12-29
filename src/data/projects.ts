@@ -40,7 +40,7 @@ export const projects: Project[] = [
       "OrangeSQL is a content management system built around privacy and security. The concept is a site that is protected from the moment it is installed, on ordinary shared hosting, with no server to manage.",
       "Setup is a two-step wizard in the browser, opened with a one-time token. It tests the database login before saving it, creates the admin account, then switches itself off for good.",
       "The admin holds posts, pages, and an image library. A site design comes from GitHub: paste the link, press Deploy, and the theme, pages, and images go live. Earlier versions are kept, so a site can be rolled back.",
-      "OrangeSQL is written in Python with Django and is an early test build. Bot checks, request throttling, and an Under Attack page are planned for later releases.",
+      "OrangeSQL is written in Python with Django, supports English only, and is an early test build. Bot checks, request throttling, and an Under Attack page are planned for later releases.",
     ],
     links: [{ label: "Full OrangeSQL site", href: "https://orangesqlpage-lwxo.vercel.app/" }],
   },
